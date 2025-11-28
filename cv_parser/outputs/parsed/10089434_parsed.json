@@ -1,0 +1,95 @@
+{
+    "basics": {
+        "name": "INFORMATION TECHNOLOGY TECHNICIAN I",
+        "email": null,
+        "phone": null,
+        "location": {
+            "city": "...",
+            "countryCode": "..."
+        },
+        "label": null,
+        "summary": "Versatile Systems Administrator possessing superior troubleshooting skills for networking issues, end user problems, and network security."
+    },
+    "work": [
+        {
+            "company": "Company Name",
+            "position": "Information Technology Technician I",
+            "website": null,
+            "startDate": "Aug 2005",
+            "endDate": null,
+            "summary": "Migrating and managing user accounts in Microsoft Office 365 and Exchange Online.",
+            "highlights": [
+                "Active Directory",
+                "Group Policy Objects",
+                "PowerShell and VBScript",
+                "Microsoft Exchange",
+                "VMWare experience"
+            ]
+        },
+        {
+            "company": "Company Name",
+            "position": null,
+            "website": null,
+            "startDate": "Aug 2007",
+            "endDate": "Current",
+            "summary": "Migrating and managing user accounts in Microsoft Office 365 and Exchange Online.",
+            "highlights": [
+                "Active Directory",
+                "Group Policy Objects",
+                "PowerShell and VBScript",
+                "Microsoft Exchange",
+                "VMWare experience"
+            ]
+        }
+    ],
+    "education": [
+        {
+            "institution": "Florida International Univeristy",
+            "area": "Information Technology",
+            "studyType": "Bachelor of Science",
+            "startDate": "2005",
+            "endDate": null,
+            "gpa": null,
+            "courses": []
+        }
+    ],
+    "skills": [
+        {
+            "name": "Programming Languages",
+            "level": "Expert",
+            "keywords": [
+                "Python",
+                "Java"
+            ]
+        },
+        {
+            "name": "Active Directory",
+            "level": null,
+            "keywords": []
+        },
+        {
+            "name": "Azure",
+            "level": null,
+            "keywords": []
+        },
+        {
+            "name": "anti-virus",
+            "level": null,
+            "keywords": [
+                "McAfee"
+            ]
+        }
+    ],
+    "certificates": [
+        {
+            "name": "CompTIA Network+",
+            "date": null,
+            "issuer": null,
+            "url": null,
+            "year": "2014"
+        }
+    ],
+    "languages": [],
+    "projects": [],
+    "references": []
+}

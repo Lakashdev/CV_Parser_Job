@@ -1,0 +1,5 @@
+.env
+cv_parser/.env
+
+# Ignore large sample CSV
+cv_parser/sample_data/kagal_resume_data/Resume/Resume.csv

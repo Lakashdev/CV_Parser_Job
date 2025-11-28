@@ -1,0 +1,190 @@
+{
+    "basics": {
+        "name": "LAKASH MAHARJAN",
+        "email": "lakashmaharjan@gmail.com",
+        "phone": "+977-9860802178 | +66-0614510323",
+        "location": {
+            "city": "Lalitpur",
+            "countryCode": "Nepal"
+        },
+        "label": null,
+        "summary": "Data Scientist with expertise in machine learning, statistical modeling, and data pipeline engineering. Experienced in developing predictive models, deploying AI/ML solutions, and applying advanced analytics to real-world problems."
+    },
+    "work": [
+        {
+            "company": "Veraison Creative Pvt.Ltd",
+            "position": "Data Analyst and AI Developer (Part Time)",
+            "website": null,
+            "startDate": "03/2025",
+            "endDate": null,
+            "summary": "Automated data pipelines, reducing manual processing and improving data quality. Integrated Python-based AI/ML models into production environments, streamlining end-to-end workflows for data processing, inference, and deployment.",
+            "highlights": [
+                "Built a wine recommendation chatbot (RAG architecture + DeepSeek API), enhancing personalized product suggestions and user engagement."
+            ]
+        },
+        {
+            "company": "Innovative Solution Pvt.Ltd",
+            "position": "Full Stack Web Developer | System Analyst",
+            "website": null,
+            "startDate": "09/2024",
+            "endDate": null,
+            "summary": "Designed and delivered data-driven web applications, performing requirement analysis, system design, and documentation. Developed waste tracking, voucher management, and municipal information systems with dashboards and data visualizations that improved reporting accuracy and decision-making efficiency.",
+            "highlights": [
+                "Integrated PostGIS/GeoServer for geospatial analysis to support urban planning.",
+                "Developed RESTful APIs for system integration across platforms; ensured seamless interoperability and performance optimization."
+            ]
+        },
+        {
+            "company": "Connect Talent Solution",
+            "position": "Online AI/ML Instructor",
+            "website": null,
+            "startDate": "04/2025",
+            "endDate": "07/2025",
+            "summary": "Taught exploratory data analysis (EDA), regression/classification models, and real-world ML applications. Created lesson plans and case studies aligning with industry use cases.",
+            "highlights": []
+        },
+        {
+            "company": "Asian Institute of Technology",
+            "position": "Student Assistant",
+            "website": null,
+            "startDate": "05/2024",
+            "endDate": "08/2024",
+            "summary": "Independently developed and customized the university’s Career Center web platform using WordPress and Elementor.",
+            "highlights": []
+        },
+        {
+            "company": "Veraison Creative Pvt.Ltd",
+            "position": "Data Management Officer",
+            "website": null,
+            "startDate": "12/2020",
+            "endDate": "07/2022",
+            "summary": "Built and maintained ETL workflows using Excel for business datasets. Conducted statistical audits and validation, improving data accuracy across CRM and ERP systems.",
+            "highlights": [
+                "Developed web scraping pipelines to extract and enrich datasets from diverse online sources, expanding product coverage and insights."
+            ]
+        },
+        {
+            "company": "Lalitpur Metropolitan City Office – Environment Department (OBA)",
+            "position": "Assistant Computer Associate",
+            "website": null,
+            "startDate": "03/2018",
+            "endDate": "12/2019",
+            "summary": "Responsible for end-to-end content data management on the official website, ensuring accuracy, consistency, and timely updates. Provided technical support for hardware, software, and networking issues.",
+            "highlights": [
+                "Assisted in designing digital materials and managing records related to municipal waste management systems."
+            ]
+        }
+    ],
+    "education": [
+        {
+            "institution": "Asian Institute of Technology",
+            "area": "Computer Science",
+            "studyType": "Masters of Science",
+            "startDate": "08/2022",
+            "endDate": "08/2024",
+            "gpa": null,
+            "courses": []
+        },
+        {
+            "institution": "The British College, Kathmandu | Leeds Beckett University Kathmandu, Nepal",
+            "area": "Computing",
+            "studyType": "Bachelors of Science (HONS)",
+            "startDate": "09/2017",
+            "endDate": "09/2021",
+            "gpa": null,
+            "courses": []
+        }
+    ],
+    "skills": [
+        {
+            "name": "Programming and ML",
+            "level": null,
+            "keywords": [
+                "Python",
+                "SQL",
+                "Pandas",
+                "NumPy",
+                "Scikit-learn",
+                "TensorFlow",
+                "PyTorch",
+                "Hugging Face",
+                "SpaCy",
+                "OpenAI API"
+            ]
+        },
+        {
+            "name": "Statistical Analysis",
+            "level": null,
+            "keywords": [
+                "Regression",
+                "hypothesis testing",
+                "probability distributions",
+                "clustering",
+                "decision trees",
+                "neural networks"
+            ]
+        },
+        {
+            "name": "Data and Pipeline",
+            "level": null,
+            "keywords": [
+                "ETL workflows",
+                "data cleaning",
+                "data imputation",
+                "PostgreSQL",
+                "PostGIS",
+                "MongoDB",
+                "MySQL"
+            ]
+        },
+        {
+            "name": "Web Development",
+            "level": null,
+            "keywords": [
+                "PHP (Laravel, product maintenance)",
+                "JavaScript",
+                "TypeScript",
+                "HTML",
+                "CSS",
+                "Bootstrap",
+                "React",
+                "Chart JS",
+                "Flask"
+            ]
+        },
+        {
+            "name": "Dev Tools",
+            "level": null,
+            "keywords": [
+                "Git",
+                "Docker",
+                "WinScp",
+                "Jira",
+                "Linux",
+                "Agile",
+                "Scrum"
+            ]
+        }
+    ],
+    "certificates": [
+        {
+            "name": null,
+            "date": "11/2024",
+            "issuer": "Springer Nature Singapore/ Data Science and Artificial Intelligence",
+            "url": null,
+            "year": null
+        }
+    ],
+    "languages": [
+        {
+            "language": "Nepali",
+            "fluency": null
+        },
+        {
+            "language": "English",
+            "fluency": "Native"
+        }
+    ],
+    "projects": [],
+    "references": []
+}
